@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.drivingsamaritans.router",
+      "sha256_cert_fingerprints": [
+        "F8:C5:A1:55:3D:6B:97:66:90:70:C2:01:CC:85:72:1B:C5:C8:CF:63:4C:AA:DE:B4:E1:B8:CD:E2:6F:6C:54:D2"
+      ]
+    }
+  }
+]

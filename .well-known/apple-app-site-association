@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["B694K3TK69.com.drivingsamaritans.router"],
+        "components": [
+          { "/": "/join", "comment": "Invite links: the app fills in the code" },
+          { "/": "/join/*" }
+        ]
+      }
+    ]
+  }
+}
